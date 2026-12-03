@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/rbus-go instead.
 module github.com/xmidt-org/rbus-go
 
 go 1.22
